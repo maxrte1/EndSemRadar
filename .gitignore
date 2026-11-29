@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+
+.vscode/
+.idea/
+.DS_Store
+
+*.tmp
+
+data/progress_log.csv
+data/plan_log.csv
+data/settings.csv
+reports/
